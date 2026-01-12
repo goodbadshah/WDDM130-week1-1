@@ -1,0 +1,25 @@
+body{
+    width: 900px;
+    margin: 0 auto;
+    border: 1px solid red;
+}
+
+h1{
+    font-family: "roboto", sans-serif;
+    font-side: large;
+    font-weight: bold;
+    font-style: italic;
+    background-color: aqua;
+    margin: 0;
+}
+
+header,main,footer{
+    border: 1px solid blue;
+}
+
+aside{
+    border: 2px solid green;
+    padding: 10px 20px 30px 40px;
+    margin: 20px;
+}
+
